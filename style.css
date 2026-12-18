@@ -1,9 +1,3 @@
-
-/* =========================================
-   SUNFLOWER BIRTHDAY THEME
-   Original animations and layouts preserved
-========================================= */
-
 * {
     box-sizing: border-box;
 }
@@ -24,10 +18,6 @@
     --leaf-light: #A7BD73;
     --paper: #FFFEF5;
 }
-
-/* =========================================
-   BODY & BACKGROUND
-========================================= */
 
 body {
     margin: 0;
@@ -70,10 +60,6 @@ body {
     bottom: -160px;
 }
 
-/* =========================================
-   MAIN LAYOUT
-========================================= */
-
 main {
     position: relative;
     z-index: 1;
@@ -110,10 +96,6 @@ main {
         transform: translateY(0);
     }
 }
-
-/* =========================================
-   WELCOME CARD
-========================================= */
 
 .welcome-card {
     width: min(100%, 650px);
@@ -174,10 +156,6 @@ main {
     max-width: 510px;
     margin: 10px auto 0;
 }
-
-/* =========================================
-   HERO GIFT ANIMATION
-========================================= */
 
 .hero-art {
     height: 210px;
@@ -291,10 +269,6 @@ main {
     }
 }
 
-/* =========================================
-   BUTTONS
-========================================= */
-
 .primary-btn,
 .secondary-btn {
     border: 0;
@@ -343,10 +317,6 @@ main {
     margin: 17px 0 0;
 }
 
-/* =========================================
-   TOP NAVIGATION
-========================================= */
-
 .topline {
     width: 100%;
     display: flex;
@@ -380,10 +350,6 @@ main {
     margin: 12px 0;
     color: var(--ink);
 }
-
-/* =========================================
-   BIRTHDAY CAKE
-========================================= */
 
 .cake-stage {
     position: relative;
@@ -556,10 +522,6 @@ main {
     font-size: 11px;
 }
 
-/* =========================================
-   BUTTON ROW
-========================================= */
-
 .button-row {
     display: flex;
     gap: 12px;
@@ -568,16 +530,9 @@ main {
     margin-top: 15px;
 }
 
-/* =========================================
-   LETTER / PAPER POPUP
-   ORIGINAL STRUCTURE PRESERVED
-========================================= */
-
 .section-kicker {
     margin-bottom: 20px;
 }
-
-/* Paper card */
 
 .letter-card {
     position: relative;
@@ -598,8 +553,6 @@ main {
     margin-bottom: 26px;
 }
 
-/* Paper stamp */
-
 .letter-stamp {
     position: absolute;
     right: 28px;
@@ -608,8 +561,6 @@ main {
     color: #DDA72C;
     font-size: 35px;
 }
-
-/* Handwritten font */
 
 .script {
     font-family: Pacifico, cursive;
@@ -642,10 +593,6 @@ main {
 .signoff strong {
     color: #C48B25;
 }
-
-/* =========================================
-   INTERACTIVE GIFT
-========================================= */
 
 .gift-interactive {
     position: relative;
@@ -737,8 +684,6 @@ main {
     opacity: .5;
 }
 
-/* Gift opening animation */
-
 .gift-interactive.open .gift-lid-big {
     transform: translate(25px, -65px) rotate(22deg);
 }
@@ -747,10 +692,6 @@ main {
     transform: translate(25px, -65px) rotate(22deg);
     transition: .7s;
 }
-
-/* =========================================
-   GIFT REVEAL
-========================================= */
 
 .gift-reveal {
     display: none;
@@ -788,10 +729,6 @@ main {
     font-size: 14px;
 }
 
-/* =========================================
-   FINAL BIRTHDAY SCREEN
-========================================= */
-
 .final-confetti {
     font-size: 35px;
     letter-spacing: 10px;
@@ -828,10 +765,6 @@ main {
     margin: 18px 0 25px;
 }
 
-/* =========================================
-   FOOTER
-========================================= */
-
 footer {
     position: relative;
     z-index: 1;
@@ -843,10 +776,6 @@ footer {
 
     padding: 0 15px 18px;
 }
-
-/* =========================================
-   CONFETTI ANIMATION
-========================================= */
 
 .confetti-piece {
     position: fixed;
@@ -869,10 +798,6 @@ footer {
         opacity: .2;
     }
 }
-
-/* =========================================
-   MOBILE RESPONSIVENESS
-========================================= */
 
 @media (max-width: 600px) {
 
