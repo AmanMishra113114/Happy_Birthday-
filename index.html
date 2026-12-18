@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff5f9e">
+  <title>Happy Birthday Vaishnavi! 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="confetti-layer" aria-hidden="true"></div>
+
+  <main>
+    <section class="screen active" id="welcome">
+      <div class="welcome-card">
+        <div class="tiny-stars">✦　✧　✦</div>
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+        <h1>Hey, <span>Vaishnavi!</span></h1>
+        <p class="lead">Someone has prepared a tiny world of happiness just for you.</p>
+        <div class="hero-art" aria-hidden="true">
+          <span class="float-heart heart-a">♥</span><span class="float-heart heart-b">✦</span>
+          <div class="gift-hero"><div class="gift-lid"></div><div class="gift-box"><i></i></div><div class="gift-bow">✿</div></div>
+          <span class="float-heart heart-c">✧</span><span class="float-heart heart-d">♥</span>
+        </div>
+        <button class="primary-btn" id="open-surprise">Open your surprise <span>→</span></button>
+        <p class="micro">Best things are worth opening slowly ✨</p>
+      </div>
+    </section>
+
+    <section class="screen" id="birthday">
+      <header class="topline"><span>MADE WITH ♡ FOR VAISHNAVI</span><button class="music-btn" id="music-toggle" aria-label="Toggle music">♫ <span>Play music</span></button></header>
+      <div class="birthday-heading">
+        <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+        <h2>Happy Birthday,<br><span>Vaishnavi!</span></h2>
+        <p class="lead">May your day be as wonderful, bright and unforgettable as you are.</p>
+      </div>
+      <div class="cake-stage">
+        <div class="cake-sparkle s1">✦</div><div class="cake-sparkle s2">✧</div>
+        <div class="cake">
+          <div class="candle"><div class="flame" id="flame"></div></div>
+          <div class="icing"></div><div class="cake-top"></div>
+          <div class="cake-layer layer-top"><span>♡</span><span>✦</span><span>♡</span></div>
+          <div class="cake-layer layer-bottom"><span>✦</span><span>♡</span><span>✦</span></div>
+          <div class="plate"></div>
+        </div>
+        <p class="cake-hint">Tap the candle to make a wish!</p>
+      </div>
+      <div class="button-row"><button class="secondary-btn" id="blow-candle">Make a wish ✨</button><button class="primary-btn" id="show-message">Read your message <span>→</span></button></div>
+    </section>
+
+    <section class="screen" id="message">
+      <div class="section-kicker">A NOTE FROM YOUR FRIEND 💌</div>
+      <div class="letter-card">
+        <div class="letter-stamp">♡</div>
+        <p class="script">Dear Vaishnavi,</p>
+        <h2>You deserve all the <span>happiness</span> in the world.</h2>
+        <p>Happy Birthday to an amazing friend! I hope this new chapter brings you endless smiles, exciting adventures, beautiful memories and everything your heart has been wishing for.</p>
+        <p>Keep being your lovely, unstoppable self. Never stop laughing, dreaming big and making ordinary days feel special. The world is brighter with you in it.</p>
+        <p class="signoff">Lots of love & good vibes, <br><strong>Your best friend ♡</strong></p>
+      </div>
+      <button class="primary-btn" id="to-gallery">A few memories <span>→</span></button>
+    </section>
+
+    <section class="screen" id="gallery">
+      <div class="section-kicker">LITTLE MOMENTS, BIG MEMORIES 📸</div>
+      <h2 class="section-title">Our memory <span>lane</span></h2>
+      <p class="lead">Add your favourite photos and make this page yours.</p>
+      <label class="upload-btn" for="photo-upload">＋ Add your photos</label>
+      <input id="photo-upload" type="file" accept="image/*" multiple hidden>
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="memory-placeholder peach"><span>✿</span><p>Good times</p></div>
+        <div class="memory-placeholder lilac"><span>☁</span><p>Big smiles</p></div>
+        <div class="memory-placeholder yellow"><span>♡</span><p>Best memories</p></div>
+      </div>
+      <p class="micro">Your selected photos stay in this browser session only.</p>
+      <button class="primary-btn" id="to-gift">One last surprise <span>→</span></button>
+    </section>
+
+    <section class="screen" id="gift">
+      <div class="section-kicker">A PRESENT JUST FOR YOU 🎁</div>
+      <h2 class="section-title">Ready to unwrap <span>it?</span></h2>
+      <p class="lead">Tap the gift. There's a little something waiting inside.</p>
+      <button class="gift-interactive" id="unwrap" aria-label="Unwrap the gift">
+        <span class="gift-glow"></span><span class="gift-lid-big"></span><span class="gift-body"><i></i></span><span class="gift-ribbon">✿</span>
+      </button>
+      <p class="micro" id="gift-hint">Tap to open your gift</p>
+      <div class="gift-reveal" id="gift-reveal"><div class="gift-emoji">🌈</div><h3>Your gift is a reminder…</h3><p>You are appreciated more than words can say. Keep shining, Vaishnavi!</p></div>
+      <button class="primary-btn" id="to-final">See your final surprise <span>→</span></button>
+    </section>
+
+    <section class="screen" id="final">
+      <div class="final-confetti">🎉 ✨ 🎈</div>
+      <p class="eyebrow">ONE MORE THING…</p>
+      <h2 class="final-title">Keep smiling,<br><span>birthday star!</span></h2>
+      <div class="final-heart">💖</div>
+      <p class="final-copy">May this year surprise you in the best ways, bring you closer to your dreams and give you a thousand reasons to smile.</p>
+      <h3>Happy Birthday, Vaishnavi! 🥳</h3>
+      <button class="secondary-btn" id="replay">Replay the surprise ↻</button>
+      <p class="micro">Made with love, just for you.</p>
+    </section>
+  </main>
+  <footer>© A birthday surprise made with ♡</footer>
+  <script src="script.js"></script>
+</body>
+</html>
